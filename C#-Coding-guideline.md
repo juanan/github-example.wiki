@@ -1,5 +1,8 @@
 # C# Coding Standards and Naming Conventions
 
+Below are our **C# coding standards**, naming conventions, and best practices.
+
+Use these in your own projects and/or adjust these to your own needs.
 
 #### 1. Do use PascalCasing for class names and method names:
 
@@ -96,21 +99,6 @@ UIControl uiControl, nextUIControl;
 ```
 
 ***Why: consistent with the Microsoft's .NET Framework. Caps would grab visually too much attention.***
-
-#### 8. Do not use Underscores in identifiers. Exception: you can prefix private fields with an underscore:
-
-```csharp 
-// Correct
-public DateTime clientAppointment;
-public TimeSpan timeLeft;    
-// Avoid
-public DateTime client_Appointment;
-public TimeSpan time_Left; 
-// Exception (Class field)
-private DateTime _registrationDate;
-```
-
-***Why: consistent with the Microsoft's .NET Framework and makes code more natural to read (without 'slur'). Also avoids underline stress (inability to see underline).***
 
 #### 9. Do use predefined type names (C# aliases) like `int`, `float`, `string` for local, parameter and member declarations. Do use .NET Framework names like `Int32`, `Single`, `String` when accessing the type's static members like `Int32.TryParse` or `String.Join`.
 
@@ -414,23 +402,6 @@ public static bool IsNullOrEmpty(string value) {
 
 ***Why: consistent with the Microsoft's .NET Framework and easy to read.***
 
-#### 27. Use Named Arguments in method calls:
-When calling a method, arguments are passed with the parameter name followed by a colon and a value. 
-
-```csharp
-// Method
-public void DoSomething(string foo, int bar) 
-{
-...
-}
-
-// Avoid
-DoSomething("someString", 1);
-// Correct
-DoSomething(foo: "someString", bar: 1);
-```
-
-***Why: consistent with the Microsoft's .NET Framework and easy to read. In Named Arguments, we do not need to pass the parameters in order as defined on method definition, so we can pass the arguments in any order on method calling.***
 
 ## Offical Reference
 
