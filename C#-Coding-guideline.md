@@ -4,11 +4,14 @@ Below are our **C# coding standards**, naming conventions, and best practices.
 
 Use these in your own projects and/or adjust these to your own needs.
 
-#### 1. Do use PascalCasing for class names and method names:
+#### 1. Do use PascalCasing for class names, method names, constants and public properties:
 
 ```csharp
 public class ClientActivity
 {
+  public const Guid ActivityCacheId = new Guid("f46d4292-0102-4398-9aee-6ffda8a8cc7f");
+  public bool HasActivities { get; set; }
+
   public void ClearStatistics()
   {
     //...
